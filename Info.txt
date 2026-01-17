@@ -1,0 +1,46 @@
+==================================================================
+                                Banking  Information System
+                ==================================================================
+                            1. Open An Account
+                            2. PIN Generate
+                            3. PIN Change
+                            4. Deposit
+                            5. WithDraw
+                            6. Search for Customer
+                            7. View Single Customer Details
+                            8. View All Customers
+                            9. Close Account
+                            10. Exit.
+                ==================================================================
+
+Table Structure
+-------------------------------------------------------------------------------
+            Banking<---Table Name
+-----------------------------------------------------------------------------------------------------------
+ACNO		CNAME			BAL			PIN         	  BNAME
+-----------------------------------------------------------------------------------------------------------
+
+
+------------------------------------------------------------------------------------------------------------
+File Structure
+------------------------------------------------------------------------------------------------------------
+1. BankExcept.py
+2. BankMenu.py
+        menu()
+3. BankAccountOpen.py
+        openaccount()
+4. BankPinGenerateUpdate.py
+        pingenerate()
+        pinupdate()
+5. BankDeposit.py
+        deposit()
+6. BankWithDraw.py
+        withdraw()
+7. BankSearchCustomer.py
+        searchcustomer()
+8. BankViewCustomers.py
+        viewcustomer()<----Single Customer
+        viewcustomers()<----Multiple Customers
+9. BankCloseAccount.py
+        accountclose()
+==============================================x===============================================
